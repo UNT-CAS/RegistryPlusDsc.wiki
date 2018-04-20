@@ -1,4 +1,4 @@
-*You can also [Remove a Reg Key ...](https://github.com/UNT-CAS/RegistryPlusDsc/wiki/Add-Reg-Key)*
+*You can also [remove a registry key ...](https://github.com/UNT-CAS/RegistryPlusDsc/wiki/Add-Reg-Key)*
 
 Add a registry key with **RegistryPlus**:
 
@@ -25,4 +25,5 @@ With **RegistryPlus**, we just build the above [Registry](https://docs.microsoft
 
 # Notes
 
-- You do not need to add a RegKey before adding values under with [Registry](https://docs.microsoft.com/en-us/powershell/dsc/registryresource).
+- I don't see much of a use case for this functionality, but since I was adding the ability to [remove a registry key](https://github.com/UNT-CAS/RegistryPlusDsc/wiki/Add-Reg-Key), it was trivial to add this functionality as well.
+- You do **not** need to add a registry key before adding values under with [Registry](https://docs.microsoft.com/en-us/powershell/dsc/registryresource).
