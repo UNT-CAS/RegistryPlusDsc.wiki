@@ -1,3 +1,5 @@
+*You can also [Add a Reg Key ...](https://github.com/UNT-CAS/RegistryPlusDsc/wiki/Add-Reg-Key)*
+
 Remove a registry key with **RegistryPlus**:
 
 ```powershell
