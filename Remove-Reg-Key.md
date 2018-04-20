@@ -19,4 +19,4 @@ Registry Remove_Key
 }
 ```
 
-With **RegistryPlus**, we just build the above Registry for you before compiling the MOF. Keeping your files cleaner, and requiring no additional modules be installed on each of your clients.
+With **RegistryPlus**, we just build the above [Registry](https://docs.microsoft.com/en-us/powershell/dsc/registryresource) configuration for you before compiling the MOF. Keeping your files cleaner, and requiring no additional modules be installed on each of your clients.
