@@ -22,3 +22,7 @@ Registry Add_Key
 ```
 
 With **RegistryPlus**, we just build the above [Registry](https://docs.microsoft.com/en-us/powershell/dsc/registryresource) configuration for you before compiling the MOF. Keeping your files cleaner, and requiring no additional modules be installed on each of your clients.
+
+# Notes
+
+- You do not need to add a RegKey before adding values under with [Registry](https://docs.microsoft.com/en-us/powershell/dsc/registryresource).
