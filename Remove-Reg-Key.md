@@ -1,4 +1,4 @@
-*You can also [Add a Reg Key ...](https://github.com/UNT-CAS/RegistryPlusDsc/wiki/Add-Reg-Key)*
+*You can also [add a registry key ...](https://github.com/UNT-CAS/RegistryPlusDsc/wiki/Add-Registry-Key)*
 
 Remove a registry key with **RegistryPlus**:
 
